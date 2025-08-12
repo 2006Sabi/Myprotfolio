@@ -1,41 +1,41 @@
 import styles from '@/styles/ContactCode.module.css';
 
 const contactItems = [
+  // {
+  //   social: 'website',
+  //   link: 'nitinranganath.com',
+  //   href: 'https://nitinranganath.com',
+  // },
   {
-    social: 'website',
-    link: 'nitinranganath.com',
-    href: 'https://nitinranganath.com',
+    social: "email",
+    link: "sabishree06@gmail.com",
+    href: "mailto:sabishree06@gmail.com",
   },
   {
-    social: 'email',
-    link: 'nitinranganath@gmail.com',
-    href: 'mailto:nitinranganath@gmail.com',
+    social: "github",
+    link: "2006Sabi",
+    href: "https://github.com/2006Sabi",
   },
   {
-    social: 'github',
-    link: 'itsnitinr',
-    href: 'https://github.com/itsnitinr',
+    social: "linkedin",
+    link: "sabishree",
+    href: "https://www.linkedin.com/in/sabishree-r-6a1481291",
   },
-  {
-    social: 'linkedin',
-    link: 'nitinranganath',
-    href: 'https://www.linkedin.com/in/nitinranganath/',
-  },
-  {
-    social: 'twitter',
-    link: 'iamnitinr',
-    href: 'https://www.twitter.com/iamnitinr',
-  },
-  {
-    social: 'telegram',
-    link: 'iamnitinr',
-    href: 'https://t.me/iamnitinr',
-  },
-  {
-    social: 'peerlist',
-    link: 'nitinranganath',
-    href: 'https://peerlist.io/nitinranganath',
-  },
+  // {
+  //   social: "twitter",
+  //   link: "iamnitinr",
+  //   href: "https://www.twitter.com/iamnitinr",
+  // },
+  // {
+  //   social: "telegram",
+  //   link: "iamnitinr",
+  //   href: "https://t.me/iamnitinr",
+  // },
+  // {
+  //   social: "peerlist",
+  //   link: "nitinranganath",
+  //   href: "https://peerlist.io/nitinranganath",
+  // },
 ];
 
 const ContactCode = () => {

@@ -11,3 +11,16 @@
 a {
   text-decoration: none;
 }
+
+/* Hide the Next.js dev tools menu div globally */
+#nextjs-dev-tools-menu {
+  display: none !important;
+}
+
+/* Hide dev-tools-info-container and related classes globally */
+.dev-tools-info-container,
+.dev-tools-info-title,
+.dev-tools-info-article,
+.dev-tools-info-button-container {
+  display: none !important;
+}

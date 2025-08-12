@@ -1,21 +1,34 @@
-import ProjectCard from '@/components/ProjectCard';
+import { useState } from 'react';
+import ProjectsSidebar from '@/components/ProjectsSidebar';
+import ProjectDetail from '@/components/ProjectDetail';
 import { projects } from '@/data/projects';
-
 import styles from '@/styles/ProjectsPage.module.css';
 
 const ProjectsPage = () => {
+  const [selectedProject, setSelectedProject] = useState<string | null>(projects[0]?.slug || null);
+
+  const handleProjectSelect = (slug: string) => {
+    setSelectedProject(slug);
+  };
+
+  const currentProject = projects.find(p => p.slug === selectedProject);
+
   return (
     <div className={styles.layout}>
-      <h1 className={styles.pageTitle}>My Projects</h1>
-      <p className={styles.pageSubtitle}>
-        Here&apos;s a collection of my recent work. These projects showcase my
-        skills in web development, design, and problem-solving.
-      </p>
-
-      <div className={styles.container}>
-        {projects.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
-        ))}
+      <ProjectsSidebar 
+        selectedProject={selectedProject}
+        onProjectSelect={handleProjectSelect}
+      />
+      
+      <div className={styles.content}>
+        {currentProject ? (
+          <ProjectDetail project={currentProject} />
+        ) : (
+          <div className={styles.emptyState}>
+            <h1>Select a project to view details</h1>
+            <p>Choose a project from the sidebar to see its details and repository link.</p>
+          </div>
+        )}
       </div>
     </div>
   );

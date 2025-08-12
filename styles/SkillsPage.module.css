@@ -1,0 +1,62 @@
+.container {
+  padding: 10px;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #F9826C;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.skillsGrid {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.skillBox {
+  background-color: #161b22;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  width: 280px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+.skillBoxTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #F9826C;
+  padding-bottom: 0.25rem;
+  color: #F9826C;
+}
+
+.skillsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skillItem {
+  background-color: #22272e;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #e1e4e8;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  cursor: default;
+  user-select: none;
+}
+.skillItem img {
+  display: block;
+}

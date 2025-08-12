@@ -1,0 +1,85 @@
+.container {
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.projectIcon {
+  flex-shrink: 0;
+}
+
+.logo {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.titleSection h1 {
+  color: #F9826C;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.description {
+  color: #8b949e;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.section h2 {
+  color: #F9826C;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+.section p {
+  color: #8b949e;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech {
+  background-color: #21262d;
+  color: #8b949e;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  border: 1px solid #30363d;
+}
+
+.repoLink {
+  color: #58a6ff;
+  text-decoration: none;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.repoLink:hover {
+  text-decoration: underline;
+}

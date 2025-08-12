@@ -1,4 +1,5 @@
 import Tab from '@/components/Tab';
+import { BsSearch } from "react-icons/bs";
 
 import styles from '@/styles/Tabsbar.module.css';
 
@@ -7,18 +8,14 @@ const Tabsbar = () => {
     <div className={styles.tabs}>
       <Tab icon="/logos/react_icon.svg" filename="home.tsx" path="/" />
       <Tab icon="/logos/html_icon.svg" filename="about.html" path="/about" />
-      <Tab icon="/logos/css_icon.svg" filename="contact.css" path="/contact" />
       <Tab icon="/logos/js_icon.svg" filename="projects.js" path="/projects" />
-      <Tab
-        icon="/logos/json_icon.svg"
-        filename="articles.json"
-        path="/articles"
-      />
-      <Tab
+      <Tab icon="/logos/css_icon.svg" filename="skills.css" path="/skills" />
+      {/* <Tab
         icon="/logos/markdown_icon.svg"
         filename="github.md"
         path="/github"
-      />
+      /> */}
+      <Tab icon="/logos/css_icon.svg" filename="contact.css" path="/contact" />
     </div>
   );
 };

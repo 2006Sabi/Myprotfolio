@@ -80,20 +80,39 @@ const GithubPage = ({ repos, user }: GithubPageProps) => {
 };
 
 export async function getStaticProps() {
-  const userRes = await fetch(
-    `https://api.github.com/users/${process.env.NEXT_PUBLIC_GITHUB_USERNAME}`
-  );
-  const user = await userRes.json();
+  const username = process.env.NEXT_PUBLIC_GITHUB_USERNAME || 'octocat';
+  
+  try {
+    const userRes = await fetch(
+      `https://api.github.com/users/${username}`
+    );
+    const user = await userRes.json();
 
-  const repoRes = await fetch(
-    `https://api.github.com/users/${process.env.NEXT_PUBLIC_GITHUB_USERNAME}/repos?sort=pushed&per_page=6`
-  );
-  const repos = await repoRes.json();
+    const repoRes = await fetch(
+      `https://api.github.com/users/${username}/repos?sort=pushed&per_page=6`
+    );
+    const repos = await repoRes.json();
 
-  return {
-    props: { title: 'GitHub', repos, user },
-    revalidate: 600,
-  };
+    return {
+      props: { title: 'GitHub', repos, user },
+      revalidate: 600,
+    };
+  } catch (error) {
+    console.error('Error fetching GitHub data:', error);
+    return {
+      props: { 
+        title: 'GitHub', 
+        repos: [], 
+        user: {
+          login: username,
+          avatar_url: '/logos/github_icon.svg',
+          public_repos: 0,
+          followers: 0
+        }
+      },
+      revalidate: 600,
+    };
+  }
 }
 
 export default GithubPage;
