@@ -14,7 +14,7 @@ const Bottombar = () => {
     <footer className={styles.bottomBar}>
       <div className={styles.container}>
         <a
-          href="https://github.com/itsnitinr/vscode-portfolio"
+          href="https://github.com/2006Sabi/portfolio"
           target="_blank"
           rel="noreferrer noopener"
           className={styles.section}
@@ -31,7 +31,6 @@ const Bottombar = () => {
       </div>
       <div className={styles.container}>
         <div className={styles.section}>
-          <SiNextdotjs className={styles.icon} />
           <p>Powered by Next.js</p>
         </div>
         <div className={styles.section}>
