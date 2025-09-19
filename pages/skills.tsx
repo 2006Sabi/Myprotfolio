@@ -31,7 +31,6 @@ const skillsData = [
       { name: "CPP", icon: TbBrandCpp },
       { name: "Python", icon: SiPython },
       { name: "JavaScript", icon: SiJavascript },
-      { name: "DBMS", icon: FaDatabase },
     ],
   },
   {
@@ -41,6 +40,7 @@ const skillsData = [
       { name: "Networks", icon: PiNetwork },
       { name: "OS", icon: DiLinux },
       { name: "DSA", icon: FaDatabase },
+      { name: "DBMS", icon: FaDatabase },
     ],
   },
   {
