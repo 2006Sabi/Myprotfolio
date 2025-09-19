@@ -23,7 +23,7 @@ export const projects: Project[] = [
     description:
       "A personal developer portfolio showcasing my skills, projects, blog, and resume.",
     logo: "https://res.cloudinary.com/da1pmfwy2/image/upload/v1754905764/WhatsApp_Image_2025-08-11_at_15.19.04_6094f98b_lsa1nn.jpg",
-    link: "https://github.com/yourusername/my-portfolio",
+    link: "https://github.com/2006Sabi/Myprotfolio",
     slug: "my-portfolio",
     details: {
       overview:
