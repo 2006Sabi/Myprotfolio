@@ -1,5 +1,4 @@
 import Tab from '@/components/Tab';
-import { BsSearch } from "react-icons/bs";
 
 import styles from '@/styles/Tabsbar.module.css';
 

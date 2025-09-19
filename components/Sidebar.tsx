@@ -3,14 +3,10 @@ import { useRouter } from 'next/router';
 import {
   VscAccount,
   VscMail,
-  VscGithubAlt,
   VscFiles,
-  VscEdit,
   VscExtensions,
   VscSearch,
 } from 'react-icons/vsc';
-
-import Image from 'next/image';
 import styles from '@/styles/Sidebar.module.css';
 
 interface SidebarItem {
