@@ -63,17 +63,6 @@ const skillsData = [
     ],
   },
   {
-    category: "DevOps Basics",
-    icon: SiDocker,
-    skills: [
-      { name: "Linux", icon: DiLinux },
-      { name: "SE", icon: MdOutlineEngineering },
-      { name: "Docker", icon: SiDocker },
-      { name: "Git", icon: FaGithub },
-      { name: "AWS", icon: FaAws },
-    ],
-  },
-  {
     category: "Tools",
     icon: SiDocker,
     skills: [

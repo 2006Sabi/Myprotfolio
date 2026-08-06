@@ -35,25 +35,27 @@ const AboutPage = () => {
             <h2 className={styles.sectionTitle}>Projects</h2>
 
             <p className={styles.paragraph}>
-              Throughout my journey as a developer, I have built several
-              full-stack applications that solve real-world problems and
-              strengthen my software engineering skills. My projects include{" "}
-              <span className={styles.highlight}>HostelHub</span>, a hostel
-              management system with automated room allocation and secure
-              role-based access;{" "}
-              <span className={styles.highlight}>GiftTimez</span>, a
-              personalized e-commerce platform featuring product customization,
-              shopping cart, wishlist, and order management;{" "}
-              <span className={styles.highlight}>SkillSphere</span>, an
+              I have developed several full-stack applications that address
+              real-world challenges while enhancing my expertise in modern web
+              development.
+              <span className={styles.highlight}> HostelHub</span> is a hostel
+              management system that automates room allocation and streamlines
+              hostel administration with secure role-based access.{" "}
+              <span className={styles.highlight}>GiftTimez</span> is a
+              personalized e-commerce platform that allows users to customize
+              gifts, manage wishlists and shopping carts, and place secure
+              orders through an intuitive interface.{" "}
+              <span className={styles.highlight}>SkillSphere</span> is an
               interactive learning platform designed to provide personalized
-              educational experiences; and{" "}
-              <span className={styles.highlight}>AgriRent</span>, a digital
-              platform that enables farmers to rent agricultural equipment and
-              purchase farming supplies through an easy-to-use online
-              marketplace. These projects have strengthened my expertise in
-              full-stack development, REST API design, database management,
-              authentication, and building scalable, secure, and user-centric
-              applications.
+              educational experiences with organized learning resources and an
+              engaging user interface.{" "}
+              <span className={styles.highlight}>AgriRent</span> is a digital
+              marketplace that enables farmers to rent agricultural equipment
+              and purchase farming supplies efficiently, making modern farming
+              resources more accessible. Through these projects, I have gained
+              hands-on experience in full-stack development, REST API design,
+              authentication, database management, responsive UI development,
+              and building scalable, user-centric applications.
             </p>
           </section>
 
