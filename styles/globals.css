@@ -24,3 +24,7 @@ a {
 .dev-tools-info-button-container {
   display: none !important;
 }
+/* Hide the Next.js dev overlay portal and floating badge in development */
+nextjs-portal {
+  display: none !important;
+}

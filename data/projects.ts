@@ -134,55 +134,69 @@ export const projects: Project[] = [
     },
   },
   {
-    title: "Customized Product Platform",
+    title: "GiftTimez",
     description:
-      "A full-stack MERN eCommerce platform designed to allow users to customize and purchase products with a seamless end-to-end experience.",
+      "A full-stack MERN-based personalized gift eCommerce platform that allows users to customize gifts, manage orders, and enjoy a seamless online shopping experience.",
+
     logo: "https://res.cloudinary.com/da1pmfwy2/image/upload/v1754905390/WhatsApp_Image_2025-08-11_at_15.10.19_5ed6da3d_tfnomd.jpg",
-    link: "https://github.com/2006Sabi/customized_frontend",
-    slug: "customized-product-platform",
+
+    link: "https://github.com/2006Sabi/GiftTimez.git",
+
+    slug: "gifttimez",
+
     details: {
       overview:
-        "A revolutionary eCommerce platform that transforms the traditional online shopping experience by enabling customers to create personalized products. This full-stack MERN application provides an intuitive customization interface where users can design their own products with real-time previews, making every purchase unique. The platform seamlessly integrates product customization, secure payments, and order management into a cohesive user experience.",
+        "GiftTimez is a modern personalized gift eCommerce platform developed using the MERN Stack. The application enables customers to browse a wide range of gifts, personalize products with custom details, and securely place orders through an intuitive shopping experience. It includes authentication, shopping cart, wishlist, order management, and an admin dashboard for efficient product and order administration.",
+
       features: [
-        "Real-time product customization with live preview",
-        "Advanced product configurator with multiple options",
-        "Image upload and custom text addition capabilities",
-        "3D product visualization for better user experience",
-        "Secure payment processing with multiple gateways",
-        "Order tracking and status notifications",
-        "Admin panel for product and design management",
-        "Customer review and rating system",
+        "Secure user authentication using JWT and Bcrypt",
+        "Personalized gift customization before purchase",
+        "Shopping cart and wishlist functionality",
+        "Product search, filtering, and category browsing",
+        "Order placement and order history tracking",
+        "Responsive UI for desktop and mobile devices",
+        "Admin dashboard for product and order management",
+        "RESTful API architecture for efficient communication",
       ],
-      techStack: ["MongoDB", "Express.js", "React", "Node.js"],
+
+      techStack: [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "JavaScript",
+        "JWT",
+        "Bcrypt",
+        "Git",
+        "GitHub",
+      ],
+
       userRoles: [
         {
           role: "Customers",
           description:
-            "Customize products, place orders, track shipments, and leave reviews",
-        },
-        {
-          role: "Designers",
-          description:
-            "Create and upload custom design templates for customer use",
+            "Browse products, customize gifts, manage wishlist and cart, place secure orders, and track their purchases.",
         },
         {
           role: "Admins",
           description:
-            "Manage products, approve custom designs, handle orders, and monitor analytics",
+            "Manage products, categories, users, customer orders, and monitor overall platform activities.",
         },
       ],
+
       challenges: [
-        "Implementing real-time 3D product visualization",
-        "Handling large file uploads for custom designs",
-        "Calculating dynamic pricing based on customization",
-        "Ensuring print-ready file generation",
+        "Implementing dynamic product customization",
+        "Managing secure authentication and authorization",
+        "Synchronizing cart and wishlist across user sessions",
+        "Designing scalable REST APIs for product and order management",
       ],
+
       futureEnhancements: [
-        "AR try-on features for products",
-        "AI-powered design suggestions",
-        "Bulk order customization tools",
-        "Integration with print-on-demand services",
-        "Social sharing of custom designs",
+        "AI-powered personalized gift recommendations",
+        "Online payment gateway integration",
+        "Real-time order tracking and notifications",
+        "Customer product reviews and ratings",
+        "Gift reminder and scheduled delivery features",
       ],
     },
   },
@@ -241,6 +255,81 @@ export const projects: Project[] = [
         "Mobile app for offline booking capabilities",
         "Integration with weather APIs for optimal scheduling",
         "Equipment sharing pools for community farming",
+      ],
+    },
+  },
+  {
+    title: "HostelHub",
+    description:
+      "A smart hostel room allocation and management system built with the MERN stack, featuring priority-based room allocation, student preferences, and comprehensive admin controls.",
+    logo: "https://res.cloudinary.com/da1pmfwy2/image/upload/v1785910645/WhatsApp_Image_2026-08-05_at_11.47.13_AM_mxncjb.jpg", // Change this to your logo path
+    link: "https://github.com/2006Sabi/Hostel_room_Allocation_System.git", // Change to your GitHub repository
+    slug: "hostelhub",
+    details: {
+      overview:
+        "HostelHub is a MERN Stack web application designed to automate hostel room allocation and management. It enables students to submit hostel applications and room preferences while allowing wardens and administrators to efficiently manage room allocation based on priority factors such as academic year, CGPA, distance from hometown, and special categories. The system provides secure authentication, real-time room availability, and transparent allocation processes.",
+
+      features: [
+        "Priority-based hostel room allocation algorithm",
+        "Student hostel application and room preference selection",
+        "Real-time room availability and occupancy tracking",
+        "Secure JWT authentication and role-based authorization",
+        "Admin dashboard for hostel, room, and student management",
+        "Warden approval and rejection workflow",
+        "Room transfer request and approval system",
+        "Notification system for allocation status updates",
+        "Hostel fee management and payment status",
+        "Responsive UI for desktop and mobile devices",
+      ],
+
+      techStack: [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "JWT Authentication",
+        "REST API",
+        "Cloudinary",
+        "OpenCage Geocoding API",
+        "CSS",
+        "Git & GitHub",
+      ],
+
+      userRoles: [
+        {
+          role: "Students",
+          description:
+            "Apply for hostel accommodation, select room preferences, view allocation results, request room transfers, and monitor application status.",
+        },
+        {
+          role: "Wardens",
+          description:
+            "Review hostel applications, approve or reject requests, manage room occupancy, process transfer requests, and monitor hostel operations.",
+        },
+        {
+          role: "Administrators",
+          description:
+            "Manage students, hostels, rooms, user accounts, allocation rules, and overall system configuration.",
+        },
+      ],
+
+      challenges: [
+        "Designing a fair priority-based room allocation algorithm",
+        "Managing concurrent room allocations without conflicts",
+        "Implementing secure role-based authentication",
+        "Handling real-time room occupancy updates",
+        "Building an efficient hostel transfer approval workflow",
+      ],
+
+      futureEnhancements: [
+        "AI-based room recommendation system",
+        "Mobile application using React Native",
+        "QR code-based hostel attendance",
+        "Online hostel fee payment integration",
+        "Maintenance request and complaint management",
+        "Email and SMS notification system",
+        "Biometric attendance integration",
+        "Analytics dashboard with hostel statistics",
       ],
     },
   },

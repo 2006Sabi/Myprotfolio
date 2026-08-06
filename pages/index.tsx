@@ -15,8 +15,8 @@ export default function HomePage() {
     },
     { code: '  const developerInfo = {', type: 'variable' },
     { code: "    name: 'Sabishree',", type: 'array-item' },
-    { code: "    role: 'Full Stack Developer',", type: 'array-item' },
-    { code: "    bio: 'Building modern web experiences'", type: 'array-item' },
+    { code: "    role: 'Software Developer',", type: 'array-item' },
+    { code: "    bio: 'Building Modern Web Applications'", type: 'array-item' },
     { code: '  };', type: 'array-end' },
     { code: '', type: 'blank' },
     { code: '  useEffect(() => {', type: 'nested-function' },
@@ -94,7 +94,7 @@ export default function HomePage() {
             Sabishree <span className={styles.accentText}>Ramasamy</span>
           </h1>
 
-          <div className={styles.developerRole}>Full Stack Web Developer</div>
+          <div className={styles.developerRole}>Software Developer</div>
 
           <p className={styles.bio}>
             I build elegant, responsive web applications with modern

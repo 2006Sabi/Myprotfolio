@@ -1,79 +1,115 @@
-import styles from '@/styles/AboutPage.module.css';
+import styles from "@/styles/AboutPage.module.css";
 
 const AboutPage = () => {
   return (
     <div className={styles.container}>
       <div className={styles.content}>
-        <h1 className={styles.title}>Sabishree</h1>
+        <h1 className={styles.title}>Sabishree R</h1>
+
         <div className={styles.subtitle}>
-          Full-Stack Developer | MERN Stack Enthusiast
+          Software Developer | MERN Stack Developer
         </div>
 
         <div className={styles.aboutContent}>
           <section className={styles.section}>
             <p className={styles.paragraph}>
-              Hey! I&apos;m Sabishree from Pollachi, India — a passionate
-              Computer Science and Engineering student at{" "}
-              <span className={styles.highlight}>
-                Sri Eshwar College of Engineering
-              </span>
-              . I specialize in building modern, scalable, and user-friendly
-              applications using the{" "}
-              <span className={styles.highlight}>MERN Stack</span>.
+              Hi! I&apos;m <span className={styles.highlight}>Sabishree R</span>
+              , a passionate Computer Science Engineering student with a strong
+              interest in building scalable web applications and solving
+              real-world problems through technology.
             </p>
+
             <p className={styles.paragraph}>
-              While I&apos;m skilled in frontend development with{" "}
-              <span className={styles.highlight}>React</span>, I also work
-              extensively with{" "}
+              I specialize in the{" "}
               <span className={styles.highlight}>
-                Node.js, Express.js, and MongoDB 
-              </span>
-               to create robust backend architectures. I&apos;ve completed over{" "}
-              <span className={styles.highlight}>400 LeetCode problems</span>{" "}
-              with a ranking above 1400, which has strengthened my
-              problem-solving skills.
+                MERN Stack (MongoDB, Express.js, React.js, and Node.js)
+              </span>{" "}
+              and enjoy creating responsive, user-friendly, and efficient
+              applications. My experience includes developing full-stack
+              projects with a strong focus on clean code, performance, and user
+              experience.
             </p>
           </section>
 
           <section className={styles.section}>
             <h2 className={styles.sectionTitle}>Projects</h2>
+
             <p className={styles.paragraph}>
-              I have built impactful projects like{" "}
-              <span className={styles.highlight}>SkillSphere</span> – a
-              personalized learning platform,{" "}
-              <span className={styles.highlight}>
-                Customized Product Platform
-              </span>{" "}
-              – an eCommerce site with multi-step product customization, and{" "}
-              <span className={styles.highlight}>AgriRent</span> – a platform
-              for renting agricultural equipment and purchasing farming
-              supplies. These projects combine strong backend logic with
-              intuitive UI to deliver real-world solutions.
+              Throughout my journey as a developer, I have built several
+              full-stack applications that solve real-world problems and
+              strengthen my software engineering skills. My projects include{" "}
+              <span className={styles.highlight}>HostelHub</span>, a hostel
+              management system with automated room allocation and secure
+              role-based access;{" "}
+              <span className={styles.highlight}>GiftTimez</span>, a
+              personalized e-commerce platform featuring product customization,
+              shopping cart, wishlist, and order management;{" "}
+              <span className={styles.highlight}>SkillSphere</span>, an
+              interactive learning platform designed to provide personalized
+              educational experiences; and{" "}
+              <span className={styles.highlight}>AgriRent</span>, a digital
+              platform that enables farmers to rent agricultural equipment and
+              purchase farming supplies through an easy-to-use online
+              marketplace. These projects have strengthened my expertise in
+              full-stack development, REST API design, database management,
+              authentication, and building scalable, secure, and user-centric
+              applications.
             </p>
           </section>
 
           <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Skills & Experience</h2>
+            <h2 className={styles.sectionTitle}>Skills & Expertise</h2>
+
             <p className={styles.paragraph}>
-              Skilled in{" "}
+              My technical expertise includes{" "}
               <span className={styles.highlight}>JavaScript (ES6+)</span>,
               <span className={styles.highlight}> React.js</span>,
               <span className={styles.highlight}> Node.js</span>,
-              <span className={styles.highlight}> Express.js</span>, and
-              <span className={styles.highlight}> MongoDB</span>. Proficient in
-              building REST APIs, integrating payment gateways like Razorpay,
-              and working with third-party APIs like Twilio WhatsApp. Also
-              experienced in version control with Git & GitHub.
+              <span className={styles.highlight}> Express.js</span>,
+              <span className={styles.highlight}> MongoDB</span>,
+              <span className={styles.highlight}> HTML5</span>,
+              <span className={styles.highlight}> CSS3</span>,
+              <span className={styles.highlight}> Tailwind CSS</span>, and
+              <span className={styles.highlight}> Git & GitHub</span>. I have a
+              strong foundation in{" "}
+              <span className={styles.highlight}>
+                Data Structures & Algorithms
+              </span>
+              ,
+              <span className={styles.highlight}>
+                {" "}
+                Object-Oriented Programming
+              </span>
+              ,<span className={styles.highlight}> DBMS</span>,
+              <span className={styles.highlight}> Operating Systems</span>,
+              <span className={styles.highlight}> Computer Networks</span>, and
+              <span className={styles.highlight}> SQL</span>. I am passionate
+              about developing scalable full-stack applications, designing
+              secure REST APIs, and writing clean, maintainable code that
+              delivers reliable and user-friendly solutions.
+            </p>
+          </section>
+
+          <section className={styles.section}>
+            <h2 className={styles.sectionTitle}>My Goal</h2>
+
+            <p className={styles.paragraph}>
+              I continuously expand my skills by exploring modern technologies,
+              building personal projects, and learning industry best practices.
+              My goal is to grow as a software engineer by developing impactful
+              products that solve meaningful problems and create value for
+              users.
             </p>
           </section>
 
           <section className={styles.section}>
             <h2 className={styles.sectionTitle}>Beyond Code</h2>
+
             <p className={styles.paragraph}>
-              When I&apos;m not coding, I love reading books, exploring new
-              technologies, and enhancing my skills through personal projects. I
-              also enjoy solving competitive programming problems and finding
-              creative solutions to real-world challenges.
+              Outside of coding, I enjoy exploring emerging technologies,
+              improving my problem-solving skills, and experimenting with new
+              development tools. I&apos;m always eager to learn, grow, and take
+              on new challenges.
             </p>
           </section>
         </div>
@@ -84,7 +120,7 @@ const AboutPage = () => {
 
 export async function getStaticProps() {
   return {
-    props: { title: 'About' },
+    props: { title: "About" },
   };
 }
 
